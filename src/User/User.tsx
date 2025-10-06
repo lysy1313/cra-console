@@ -1,7 +1,7 @@
 export const User = () => {
     return(
         <div>
-            <h2>User123123123123</h2>
+            <h2>User</h2>
         </div>
     )
 }
